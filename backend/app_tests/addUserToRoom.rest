@@ -1,0 +1,8 @@
+### Test Add User To Room Route
+POST http://localhost:3000/api/room/addUserToRoom
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "roomId": 1
+}

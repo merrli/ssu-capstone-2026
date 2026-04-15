@@ -1,0 +1,17 @@
+### Test Remove User From Room Route (POST)
+POST http://localhost:3000/api/room/removeUserFromRoom
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "roomId": 1
+}
+
+### Test Remove User From Room Route (DELETE)
+DELETE http://localhost:3000/api/room/removeUserFromRoom
+Content-Type: application/json
+
+{
+  "userId": 1,
+  "roomId": 1
+}

@@ -1,0 +1,9 @@
+### Test Signup Route
+POST http://localhost:3000/api/users/register
+Content-Type: application/json
+
+{
+  "username": "testuser123",
+  "email": "test123@email.com",
+  "password": "password123"
+}

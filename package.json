@@ -1,0 +1,28 @@
+{
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "db:init": "node scripts/initLocalDb.js"
+  },
+  "dependencies": {
+    "@supabase/supabase-js": "^2.99.0",
+    "@types/node": "^25.3.0",
+    "bcrypt": "^6.0.0",
+    "cor": "^0.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "jsonwebtoken": "^9.0.3",
+    "next": "^16.1.6",
+    "pg": "^8.18.0",
+    "postgres": "^3.4.8",
+    "save-dev": "^0.0.1-security"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.14",
+    "nodemon": "^3.1.11",
+    "typescript": "5.9.3"
+  }
+}
